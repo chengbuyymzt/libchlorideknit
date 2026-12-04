@@ -23,19 +23,31 @@ void parity_count() {
     (void)odds;
 }
 
+void max_of_two() {
+    int a = 33, b = 57;
+    int m = (a > b) ? a : b;
+    (void)m;
+}
+
+void sum_range() {
+    int acc = 0;
+    for (int i = 10; i <= 20; ++i) acc += i;
+    (void)acc;
+}
+
 extern "C" int cedar_beacon();
-extern "C" void misty_kite();
-extern "C" void clever_meadow();
-extern "C" void serene_beacon();
-extern "C" void amber_grove();
+extern "C" void noble_boulder();
+extern "C" void quiet_canyon();
+extern "C" void verdant_summit();
 
 int main() {
     merge_text();
     count_down();
     parity_count();
-    misty_kite();
-    clever_meadow();
-    serene_beacon();
-    amber_grove();
+    max_of_two();
+    sum_range();
+    noble_boulder();
+    quiet_canyon();
+    verdant_summit();
     return cedar_beacon();
 }
