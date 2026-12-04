@@ -14,12 +14,6 @@ void count_down() {
     (void)acc;
 }
 
-void max_of_two() {
-    int a = 33, b = 57;
-    int m = (a > b) ? a : b;
-    (void)m;
-}
-
 void parity_count() {
     int evens = 0, odds = 0;
     for (int i = 1; i <= 20; ++i) {
@@ -30,15 +24,18 @@ void parity_count() {
 }
 
 extern "C" int cedar_beacon();
-extern "C" void lunar_signal();
-extern "C" void lunar_willow();
+extern "C" void misty_kite();
+extern "C" void clever_meadow();
+extern "C" void serene_beacon();
+extern "C" void amber_grove();
 
 int main() {
     merge_text();
     count_down();
-    max_of_two();
     parity_count();
-    lunar_signal();
-    lunar_willow();
+    misty_kite();
+    clever_meadow();
+    serene_beacon();
+    amber_grove();
     return cedar_beacon();
 }
